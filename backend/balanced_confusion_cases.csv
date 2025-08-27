@@ -1,0 +1,201 @@
+Age,Sex,BMI,AlcoholDrinksPerWeek,Diabetes,MetabolicSyndrome,Hypertension,Dyslipidemia,Obesity,HBV,HCV,NAFLD,AlcoholUseDisorder,SWE_kPa,ALT,AST,Platelets,Albumin,Bilirubin,fibrosis_target,intended_outcome,Scenario
+69,0,43.8,3,1,1,0,1,1,0,0,1,0,10.3,47.0,57.0,193.0,4.2,1.1,0,FP,False positive: severe steatosis/obesity
+38,1,40.0,6,0,1,0,0,1,0,0,1,0,6.4,32.0,31.0,182.0,3.8,0.9,0,TN,Healthy/normal labs
+82,1,34.2,22,1,0,1,0,1,0,0,1,0,21.8,52.0,51.0,210.0,3.9,1.5,0,FP,False positive: hepatic congestion (right-heart failure)
+28,0,42.2,25,0,1,0,1,1,0,0,1,0,6.8,18.0,19.0,307.0,4.1,0.5,1,FN,False negative: low SWE due to obesity window
+35,1,44.1,2,1,1,1,1,1,0,0,1,0,7.5,24.0,39.0,188.0,4.1,0.9,1,FN,False negative: low SWE due to obesity window
+25,0,31.4,17,1,1,1,1,1,0,0,0,0,13.6,55.0,65.0,228.0,4.1,3.0,0,FP,False positive: extrahepatic cholestasis
+18,1,28.7,3,0,0,0,0,0,0,0,1,0,23.9,130.0,79.0,94.0,3.0,1.7,1,TP,Advanced fibrosis phenotype
+77,0,40.2,18,1,1,1,0,1,0,0,1,0,11.0,82.0,46.0,196.0,3.7,1.0,0,FP,False positive: severe steatosis/obesity
+45,1,34.8,2,0,0,0,0,1,0,0,0,0,17.9,42.0,47.0,176.0,3.6,3.9,0,FP,False positive: extrahepatic cholestasis
+43,1,38.8,5,1,0,1,0,1,0,0,1,0,7.4,38.0,17.0,272.0,3.6,1.2,1,FN,False negative: low SWE due to obesity window
+82,1,21.0,3,1,0,0,0,0,0,0,1,0,7.0,37.0,24.0,239.0,4.6,0.8,0,TN,Healthy/normal labs
+30,0,23.5,18,1,0,1,1,0,0,0,0,0,4.6,20.0,19.0,192.0,3.9,0.8,0,TN,Healthy/normal labs
+47,1,21.7,11,1,0,0,0,0,0,0,1,0,16.5,65.0,48.0,246.0,3.6,2.9,0,FP,False positive: extrahepatic cholestasis
+43,0,38.1,10,0,1,1,0,1,0,0,1,0,19.8,56.0,59.0,147.0,2.7,3.7,1,TP,Advanced fibrosis phenotype
+77,0,18.3,13,1,0,0,0,0,0,0,0,0,5.5,18.0,20.0,211.0,4.1,1.2,0,TN,Healthy/normal labs
+61,0,44.3,13,0,0,1,1,1,0,0,1,0,7.6,40.0,16.0,266.0,4.0,0.7,1,FN,False negative: low SWE due to obesity window
+67,1,37.5,15,0,1,0,0,1,0,0,1,0,6.9,18.0,27.0,251.0,4.6,1.0,0,TN,Healthy/normal labs
+31,1,39.7,8,1,0,1,1,1,0,0,1,0,8.3,35.0,19.0,297.0,3.6,0.9,1,FN,False negative: low SWE due to obesity window
+40,1,42.2,17,0,0,1,0,1,0,0,1,0,23.8,96.0,138.0,87.0,2.7,1.5,1,TP,Advanced fibrosis phenotype
+44,0,29.4,22,1,0,0,0,0,0,0,0,0,20.2,376.0,276.0,203.0,3.8,1.1,0,FP,False positive: acute hepatitis (inflammation)
+59,0,25.4,25,1,1,0,0,0,0,0,1,0,11.6,25.0,25.0,186.0,3.6,1.1,0,FP,False positive: post-prandial stiffness rise
+47,0,21.7,20,1,0,0,1,0,0,0,1,1,8.7,22.0,22.0,231.0,3.5,0.6,1,FN,False negative: low albumin but mild enzymes
+47,1,39.6,18,0,0,1,0,1,0,0,1,0,7.9,29.0,39.0,207.0,3.8,0.5,1,FN,False negative: low SWE due to obesity window
+53,0,44.8,3,1,1,1,1,1,1,0,1,0,11.2,46.0,44.0,171.0,3.7,1.2,0,FP,False positive: severe steatosis/obesity
+44,0,42.5,23,0,0,0,0,1,0,0,0,0,13.6,49.0,82.0,225.0,4.1,5.0,0,FP,False positive: extrahepatic cholestasis
+85,0,40.0,7,0,0,1,0,1,0,0,0,0,18.0,180.0,126.0,109.0,3.1,2.3,1,TP,Advanced fibrosis phenotype
+36,1,41.5,8,1,1,0,0,1,1,0,1,0,15.8,126.0,107.0,143.0,2.6,3.9,1,TP,Advanced fibrosis phenotype
+53,0,25.9,17,0,1,1,0,0,0,0,1,0,24.7,107.0,204.0,103.0,3.3,2.6,1,TP,Advanced fibrosis phenotype
+68,0,39.0,10,1,0,1,1,1,0,0,1,0,23.3,63.0,140.0,147.0,3.3,2.0,1,TP,Advanced fibrosis phenotype
+50,1,23.5,1,0,1,1,1,0,0,0,1,0,24.1,136.0,63.0,102.0,3.0,2.4,1,TP,Advanced fibrosis phenotype
+46,0,40.5,19,1,0,1,1,1,0,0,1,0,24.1,85.0,98.0,115.0,2.8,1.4,1,TP,Advanced fibrosis phenotype
+27,0,27.6,7,1,1,0,1,0,0,0,1,0,18.2,522.0,159.0,199.0,3.7,2.0,0,FP,False positive: acute hepatitis (inflammation)
+51,1,24.5,11,0,1,1,1,0,0,0,0,0,6.9,26.0,36.0,288.0,4.8,0.4,0,TN,Healthy/normal labs
+30,1,31.1,4,0,0,1,0,1,0,0,1,0,6.8,28.0,36.0,220.0,4.1,0.5,0,TN,Healthy/normal labs
+56,1,34.3,15,0,0,1,0,1,0,0,1,1,7.1,17.0,19.0,233.0,3.8,1.1,0,TN,Healthy/normal labs
+24,1,25.9,15,1,1,1,1,0,0,0,0,0,17.5,98.0,152.0,124.0,3.2,1.4,1,TP,Advanced fibrosis phenotype
+37,0,37.1,2,0,1,1,1,1,0,0,0,0,14.9,46.0,68.0,209.0,4.0,1.1,0,FP,False positive: hepatic congestion (right-heart failure)
+71,0,27.3,4,1,0,0,1,0,0,0,1,0,7.7,32.0,31.0,238.0,3.7,1.0,1,FN,False negative: elderly with near-normal labs
+63,0,35.7,10,1,1,1,0,1,0,0,1,0,4.7,34.0,36.0,290.0,3.9,1.0,0,TN,Healthy/normal labs
+71,1,41.6,19,0,1,1,1,1,0,0,1,0,6.2,24.0,22.0,290.0,4.6,0.7,0,TN,Healthy/normal labs
+34,1,25.6,12,1,0,1,0,0,1,0,1,0,14.3,157.0,131.0,150.0,2.9,3.7,1,TP,Advanced fibrosis phenotype
+36,1,18.4,22,0,0,0,1,0,0,0,0,0,5.6,27.0,22.0,189.0,4.1,0.5,0,TN,Healthy/normal labs
+22,0,22.0,19,1,1,1,0,0,0,0,0,1,4.5,23.0,17.0,230.0,4.0,0.8,0,TN,Healthy/normal labs
+84,0,38.2,2,1,1,1,1,1,0,0,1,0,12.9,61.0,41.0,183.0,4.4,0.8,0,FP,False positive: severe steatosis/obesity
+36,1,24.9,23,1,0,0,1,0,1,0,0,0,8.9,35.0,34.0,207.0,3.1,1.2,1,FN,False negative: low albumin but mild enzymes
+71,0,43.6,4,1,0,0,0,1,0,0,0,0,5.1,25.0,31.0,224.0,3.9,0.4,0,TN,Healthy/normal labs
+59,1,30.4,25,0,0,1,0,1,0,0,0,0,20.0,78.0,125.0,87.0,2.6,3.0,1,TP,Advanced fibrosis phenotype
+47,0,23.3,14,0,1,0,1,0,0,0,1,0,9.9,27.0,40.0,239.0,3.4,1.2,1,FN,False negative: low albumin but mild enzymes
+53,0,25.6,1,1,0,0,1,0,0,0,1,0,9.8,44.0,39.0,251.0,3.6,1.0,1,FN,False negative: low albumin but mild enzymes
+34,0,20.1,25,1,0,0,0,0,0,0,0,0,15.7,396.0,487.0,223.0,4.2,1.6,0,FP,False positive: acute hepatitis (inflammation)
+28,0,43.2,13,1,0,1,1,1,1,0,0,0,5.7,21.0,21.0,283.0,4.5,0.7,0,TN,Healthy/normal labs
+59,1,32.7,4,0,1,1,1,1,0,0,0,0,19.8,58.0,128.0,93.0,2.5,3.5,1,TP,Advanced fibrosis phenotype
+74,1,23.0,9,0,1,1,0,0,0,0,1,0,20.7,90.0,109.0,148.0,3.3,3.9,1,TP,Advanced fibrosis phenotype
+71,1,33.7,3,0,1,1,0,1,0,0,1,0,19.5,43.0,80.0,253.0,4.2,2.6,0,FP,False positive: extrahepatic cholestasis
+84,1,35.4,21,1,0,0,1,1,0,0,1,0,7.1,34.0,24.0,308.0,3.8,1.0,1,FN,False negative: low SWE due to obesity window
+43,1,44.4,15,0,1,1,0,1,0,0,1,0,5.7,36.0,36.0,190.0,3.9,1.0,0,TN,Healthy/normal labs
+72,1,29.0,17,1,1,1,1,0,1,0,1,0,21.4,55.0,76.0,281.0,3.6,0.7,0,FP,False positive: hepatic congestion (right-heart failure)
+69,0,39.9,1,1,1,1,1,1,0,0,1,0,19.8,147.0,195.0,96.0,3.2,3.2,1,TP,Advanced fibrosis phenotype
+83,1,21.6,20,1,1,0,0,0,0,0,0,0,17.7,48.0,89.0,223.0,3.7,4.5,0,FP,False positive: extrahepatic cholestasis
+76,1,43.6,2,1,0,0,1,1,0,0,0,0,21.4,112.0,129.0,91.0,3.4,4.0,1,TP,Advanced fibrosis phenotype
+33,1,33.5,12,1,0,0,1,1,0,0,0,0,5.7,17.0,30.0,210.0,4.0,0.3,0,TN,Healthy/normal labs
+41,1,22.4,8,1,1,0,1,0,0,0,1,0,12.7,35.0,42.0,299.0,4.1,0.5,0,FP,False positive: post-prandial stiffness rise
+67,0,32.8,11,1,1,1,1,1,0,1,1,0,19.6,111.0,152.0,81.0,2.8,3.6,1,TP,Advanced fibrosis phenotype
+49,1,41.7,19,0,0,0,1,1,0,0,1,0,20.3,140.0,78.0,129.0,3.3,3.7,1,TP,Advanced fibrosis phenotype
+85,1,44.3,7,0,0,0,0,1,0,0,1,0,6.8,15.0,18.0,260.0,3.8,0.9,0,TN,Healthy/normal labs
+72,1,18.1,15,0,0,1,1,0,0,0,0,0,5.1,23.0,34.0,267.0,4.1,0.4,0,TN,Healthy/normal labs
+44,0,25.9,11,0,1,0,0,0,0,0,0,0,11.8,42.0,41.0,290.0,3.5,0.6,0,FP,False positive: post-prandial stiffness rise
+64,0,28.5,12,0,0,1,0,0,0,0,1,0,8.7,24.0,20.0,383.0,3.8,1.0,1,FN,False negative: thrombocytosis masking severity
+38,1,30.5,1,0,0,1,0,1,0,0,0,0,6.5,19.0,19.0,312.0,4.1,1.1,0,TN,Healthy/normal labs
+19,0,42.4,5,1,1,0,1,1,0,0,0,0,6.1,27.0,25.0,255.0,4.4,0.4,0,TN,Healthy/normal labs
+29,1,23.3,22,0,0,1,0,0,0,0,0,0,12.5,21.0,32.0,234.0,4.0,0.5,0,FP,False positive: post-prandial stiffness rise
+72,0,29.3,21,1,0,0,1,0,0,0,1,0,8.3,17.0,23.0,224.0,3.5,0.8,1,FN,False negative: elderly with near-normal labs
+29,0,38.7,9,1,1,1,0,1,0,0,1,0,7.4,17.0,23.0,184.0,3.7,0.9,1,FN,False negative: low SWE due to obesity window
+34,1,32.3,13,0,0,0,1,1,0,0,1,0,22.7,55.0,144.0,150.0,2.8,2.2,1,TP,Advanced fibrosis phenotype
+46,1,32.2,11,1,1,1,1,1,0,0,0,0,6.0,36.0,18.0,287.0,3.8,0.9,0,TN,Healthy/normal labs
+25,0,33.1,9,0,1,0,1,1,0,0,0,0,17.1,449.0,223.0,297.0,3.6,1.8,0,FP,False positive: acute hepatitis (inflammation)
+46,0,19.0,8,1,0,0,0,0,0,0,1,1,15.2,40.0,50.0,247.0,3.9,4.2,0,FP,False positive: extrahepatic cholestasis
+31,1,23.9,11,1,0,0,0,0,0,1,0,0,23.0,114.0,116.0,123.0,2.6,1.4,1,TP,Advanced fibrosis phenotype
+81,0,22.5,12,1,0,1,1,0,0,0,1,0,15.7,81.0,93.0,96.0,2.9,2.9,1,TP,Advanced fibrosis phenotype
+20,1,33.0,14,0,1,1,1,1,0,0,0,0,15.2,94.0,62.0,135.0,2.7,1.6,1,TP,Advanced fibrosis phenotype
+82,0,33.0,5,1,1,1,0,1,0,0,0,0,20.0,40.0,84.0,253.0,3.8,1.0,0,FP,False positive: hepatic congestion (right-heart failure)
+85,1,34.5,21,1,0,0,1,1,0,0,1,0,5.9,20.0,18.0,310.0,4.3,0.8,0,TN,Healthy/normal labs
+74,1,20.9,8,1,1,1,1,0,0,0,0,0,9.3,32.0,25.0,249.0,3.0,0.8,1,FN,False negative: low albumin but mild enzymes
+68,1,31.5,16,0,0,1,0,1,1,0,0,0,19.6,57.0,84.0,268.0,4.2,1.3,0,FP,False positive: hepatic congestion (right-heart failure)
+62,1,34.3,16,1,0,0,0,1,1,0,1,0,13.4,79.0,41.0,292.0,3.6,3.7,0,FP,False positive: extrahepatic cholestasis
+51,0,35.4,3,1,1,0,1,1,0,0,1,0,7.3,36.0,17.0,251.0,4.0,1.1,0,TN,Healthy/normal labs
+26,1,24.8,2,1,0,0,0,0,0,0,1,0,17.8,610.0,495.0,254.0,3.6,1.5,0,FP,False positive: acute hepatitis (inflammation)
+84,0,27.7,16,0,1,0,0,0,0,0,1,0,5.9,37.0,22.0,227.0,4.3,0.5,0,TN,Healthy/normal labs
+39,1,23.1,20,1,0,1,1,0,0,0,1,0,14.0,96.0,113.0,147.0,2.6,3.9,1,TP,Advanced fibrosis phenotype
+29,1,37.9,5,0,1,1,0,1,0,0,0,0,6.8,33.0,34.0,222.0,4.6,0.3,0,TN,Healthy/normal labs
+76,1,22.9,23,0,1,0,1,0,0,0,0,0,8.5,24.0,19.0,187.0,3.4,0.7,1,FN,False negative: elderly with near-normal labs
+19,0,23.7,2,1,1,0,0,0,0,0,1,0,15.7,186.0,186.0,92.0,3.3,2.9,1,TP,Advanced fibrosis phenotype
+61,0,20.8,18,0,0,1,0,0,1,0,1,0,9.4,35.0,32.0,317.0,3.7,1.1,1,FN,False negative: thrombocytosis masking severity
+65,1,30.7,5,0,0,1,0,1,0,0,1,0,9.9,44.0,37.0,189.0,3.0,1.3,1,FN,False negative: low albumin but mild enzymes
+42,1,19.7,6,1,0,0,1,0,0,0,1,0,21.1,170.0,73.0,119.0,3.3,3.2,1,TP,Advanced fibrosis phenotype
+30,0,38.9,20,0,1,1,0,1,0,0,0,0,19.7,50.0,69.0,242.0,3.9,0.9,0,FP,False positive: hepatic congestion (right-heart failure)
+81,1,43.8,16,1,0,1,0,1,0,0,0,0,17.9,795.0,403.0,212.0,3.6,0.9,0,FP,False positive: acute hepatitis (inflammation)
+71,1,44.3,12,1,1,0,0,1,0,0,1,0,14.0,41.0,37.0,251.0,3.5,0.5,0,FP,False positive: post-prandial stiffness rise
+22,1,42.8,19,1,0,0,1,1,0,1,0,0,8.2,29.0,24.0,309.0,4.1,1.0,1,FN,False negative: thrombocytosis masking severity
+79,1,26.4,4,0,1,1,1,0,0,0,0,0,7.4,23.0,31.0,308.0,4.6,0.6,0,TN,Healthy/normal labs
+81,1,22.7,4,0,1,0,0,0,1,0,1,0,7.2,27.0,23.0,219.0,4.4,1.2,0,TN,Healthy/normal labs
+36,1,36.0,25,1,1,1,0,1,0,0,0,0,9.5,49.0,40.0,208.0,3.5,1.2,1,FN,False negative: low albumin but mild enzymes
+68,1,21.1,17,1,1,1,0,0,0,0,1,0,18.3,123.0,112.0,110.0,2.8,1.4,1,TP,Advanced fibrosis phenotype
+18,0,24.0,17,0,0,1,1,0,0,0,0,0,7.4,20.0,17.0,279.0,3.8,0.5,0,TN,Healthy/normal labs
+51,1,21.6,20,1,0,1,0,0,0,0,1,1,14.0,126.0,129.0,101.0,2.6,2.2,1,TP,Advanced fibrosis phenotype
+27,0,31.8,5,1,0,1,1,1,1,0,1,0,8.9,34.0,31.0,426.0,4.1,0.7,1,FN,False negative: thrombocytosis masking severity
+68,0,18.2,9,0,0,1,0,0,0,0,0,0,9.1,27.0,44.0,374.0,3.4,0.6,1,FN,False negative: thrombocytosis masking severity
+81,1,19.7,3,1,0,0,0,0,0,0,1,0,13.9,28.0,34.0,224.0,4.4,0.7,0,FP,False positive: post-prandial stiffness rise
+78,0,35.3,11,1,1,1,0,1,0,0,0,0,20.8,147.0,97.0,107.0,2.6,1.5,1,TP,Advanced fibrosis phenotype
+68,1,35.5,1,0,0,0,0,1,0,0,1,0,8.3,17.0,18.0,314.0,4.2,0.8,1,FN,False negative: low SWE due to obesity window
+48,1,33.0,15,1,1,1,1,1,1,1,0,0,17.0,32.0,57.0,266.0,3.6,1.0,0,FP,False positive: hepatic congestion (right-heart failure)
+49,0,19.1,17,0,1,1,1,0,0,0,1,0,18.2,47.0,70.0,227.0,3.5,1.0,0,FP,False positive: hepatic congestion (right-heart failure)
+28,1,35.8,22,1,1,1,0,1,0,1,1,0,11.2,78.0,41.0,233.0,3.6,1.3,0,FP,False positive: severe steatosis/obesity
+74,0,29.7,4,1,0,1,0,0,0,1,1,0,13.9,37.0,71.0,214.0,4.4,0.7,0,FP,False positive: hepatic congestion (right-heart failure)
+66,0,37.6,25,0,1,0,0,1,0,0,1,0,7.9,23.0,22.0,181.0,4.0,1.1,1,FN,False negative: low SWE due to obesity window
+67,1,23.7,25,0,0,0,0,0,0,0,1,1,9.1,48.0,48.0,223.0,3.1,0.8,1,FN,False negative: low albumin but mild enzymes
+75,1,19.1,9,0,0,0,0,0,0,0,0,0,5.6,35.0,25.0,216.0,4.6,1.2,0,TN,Healthy/normal labs
+64,1,35.9,16,1,1,0,1,1,0,0,0,0,13.2,24.0,33.0,187.0,4.0,0.4,0,FP,False positive: post-prandial stiffness rise
+68,1,25.1,11,0,1,1,0,0,0,0,0,0,8.5,44.0,42.0,439.0,4.0,0.9,1,FN,False negative: thrombocytosis masking severity
+59,0,36.7,14,1,0,1,0,1,0,0,0,0,8.1,26.0,22.0,400.0,3.9,1.0,1,FN,False negative: thrombocytosis masking severity
+79,1,19.4,20,1,0,0,0,0,0,0,0,0,16.0,87.0,121.0,116.0,2.8,1.6,1,TP,Advanced fibrosis phenotype
+82,0,25.3,25,0,1,0,0,0,1,0,0,0,5.2,25.0,30.0,271.0,4.5,0.8,0,TN,Healthy/normal labs
+40,0,30.8,23,0,0,1,1,1,0,0,0,0,13.4,34.0,60.0,286.0,3.6,0.6,0,FP,False positive: hepatic congestion (right-heart failure)
+32,1,41.0,3,0,0,0,0,1,0,0,1,0,8.5,16.0,30.0,277.0,4.1,0.7,1,FN,False negative: low SWE due to obesity window
+51,0,32.8,24,0,1,0,0,1,0,0,0,0,17.4,75.0,172.0,127.0,2.7,2.0,1,TP,Advanced fibrosis phenotype
+84,0,42.2,10,0,1,1,0,1,1,0,0,0,7.4,20.0,23.0,299.0,4.3,0.5,0,TN,Healthy/normal labs
+29,1,32.0,5,1,0,1,0,1,0,0,0,0,23.0,162.0,92.0,116.0,2.8,1.4,1,TP,Advanced fibrosis phenotype
+29,0,29.1,24,1,0,1,0,0,0,0,1,1,21.7,138.0,197.0,105.0,3.3,3.9,1,TP,Advanced fibrosis phenotype
+31,1,24.8,0,0,0,0,1,0,1,0,1,0,8.7,46.0,42.0,165.0,3.1,0.9,1,FN,False negative: low albumin but mild enzymes
+57,1,33.1,11,1,0,1,0,1,0,0,1,0,20.9,113.0,217.0,146.0,3.1,1.6,1,TP,Advanced fibrosis phenotype
+78,1,22.2,17,0,0,0,0,0,0,0,1,0,5.1,35.0,16.0,210.0,4.3,1.0,0,TN,Healthy/normal labs
+37,1,21.9,4,1,0,0,1,0,0,0,0,0,5.8,27.0,23.0,207.0,4.1,0.9,0,TN,Healthy/normal labs
+75,0,23.0,7,0,1,0,1,0,1,0,0,0,8.8,17.0,24.0,183.0,3.4,1.1,1,FN,False negative: elderly with near-normal labs
+50,1,43.6,0,0,1,0,1,1,0,0,0,1,9.8,49.0,41.0,205.0,3.1,1.3,1,FN,False negative: low albumin but mild enzymes
+81,0,44.0,15,1,1,1,0,1,0,0,0,0,7.7,33.0,29.0,246.0,4.0,1.1,1,FN,False negative: elderly with near-normal labs
+68,1,36.6,7,1,0,0,1,1,0,0,0,1,20.9,183.0,126.0,84.0,3.1,2.3,1,TP,Advanced fibrosis phenotype
+56,1,20.4,0,1,0,0,1,0,0,0,1,0,14.6,168.0,195.0,131.0,2.5,3.4,1,TP,Advanced fibrosis phenotype
+30,0,25.9,8,0,0,1,0,0,0,0,1,0,18.4,578.0,574.0,200.0,4.0,1.5,0,FP,False positive: acute hepatitis (inflammation)
+47,1,44.3,10,1,0,1,0,1,0,0,0,0,22.0,117.0,167.0,88.0,3.2,1.6,1,TP,Advanced fibrosis phenotype
+37,0,44.3,23,1,1,0,0,1,0,0,0,0,21.2,83.0,80.0,90.0,2.8,2.1,1,TP,Advanced fibrosis phenotype
+58,0,40.7,0,1,1,1,0,1,0,0,0,0,15.3,33.0,58.0,180.0,4.4,1.4,0,FP,False positive: hepatic congestion (right-heart failure)
+49,1,27.6,22,1,0,1,0,0,0,0,0,0,14.1,87.0,84.0,279.0,4.1,4.0,0,FP,False positive: extrahepatic cholestasis
+48,1,31.0,21,1,0,0,0,1,1,0,1,0,19.0,103.0,180.0,110.0,3.0,2.0,1,TP,Advanced fibrosis phenotype
+39,1,38.1,10,0,1,0,0,1,0,0,1,0,14.5,143.0,71.0,118.0,3.2,1.6,1,TP,Advanced fibrosis phenotype
+23,0,31.7,13,1,1,0,1,1,0,0,1,0,21.6,197.0,199.0,130.0,2.9,2.2,1,TP,Advanced fibrosis phenotype
+73,1,44.9,5,0,1,1,1,1,0,0,0,0,15.8,42.0,74.0,270.0,4.3,3.7,0,FP,False positive: extrahepatic cholestasis
+82,1,23.2,19,1,0,0,0,0,0,0,0,0,8.0,16.0,34.0,248.0,3.6,1.1,1,FN,False negative: elderly with near-normal labs
+24,1,42.1,6,0,0,1,0,1,0,0,1,0,21.7,37.0,54.0,196.0,3.8,1.4,0,FP,False positive: hepatic congestion (right-heart failure)
+65,0,39.0,3,1,0,0,1,1,0,0,0,0,6.4,18.0,20.0,188.0,4.5,0.8,0,TN,Healthy/normal labs
+29,0,22.2,4,0,1,1,1,0,0,0,0,0,6.3,23.0,32.0,216.0,4.5,1.0,0,TN,Healthy/normal labs
+74,1,22.2,1,0,0,0,1,0,0,0,1,0,6.7,22.0,21.0,257.0,4.0,1.2,0,TN,Healthy/normal labs
+35,0,27.9,15,0,0,0,0,0,0,0,0,0,23.6,168.0,121.0,98.0,2.5,3.0,1,TP,Advanced fibrosis phenotype
+85,0,20.5,7,1,1,1,1,0,0,0,0,0,9.6,47.0,34.0,219.0,3.0,0.9,1,FN,False negative: low albumin but mild enzymes
+21,1,30.8,6,1,1,1,1,1,0,0,1,0,16.4,89.0,71.0,288.0,3.8,2.0,0,FP,False positive: extrahepatic cholestasis
+81,0,40.3,22,1,1,1,0,1,0,0,1,0,13.8,50.0,69.0,203.0,4.3,1.2,0,FP,False positive: severe steatosis/obesity
+78,0,29.4,20,0,1,0,1,0,0,0,0,0,9.4,18.0,27.0,235.0,3.8,0.5,1,FN,False negative: elderly with near-normal labs
+52,0,36.9,14,1,0,0,0,1,0,1,0,0,17.7,77.0,83.0,105.0,3.2,3.7,1,TP,Advanced fibrosis phenotype
+23,1,40.5,25,0,1,1,1,1,0,0,1,0,16.2,164.0,209.0,96.0,3.0,3.1,1,TP,Advanced fibrosis phenotype
+21,0,24.9,15,1,1,1,1,0,0,0,1,0,19.4,515.0,195.0,222.0,4.1,1.2,0,FP,False positive: acute hepatitis (inflammation)
+65,0,28.9,1,1,0,0,0,0,0,0,0,0,7.2,29.0,35.0,259.0,4.7,1.1,0,TN,Healthy/normal labs
+25,1,19.3,7,0,0,1,1,0,0,0,1,0,21.5,70.0,149.0,93.0,2.6,3.2,1,TP,Advanced fibrosis phenotype
+18,0,40.7,14,1,1,1,1,1,0,0,0,0,9.0,21.0,35.0,402.0,4.0,0.6,1,FN,False negative: thrombocytosis masking severity
+18,1,19.0,16,1,0,0,0,0,0,0,1,0,15.0,159.0,113.0,91.0,3.4,3.1,1,TP,Advanced fibrosis phenotype
+22,1,38.2,20,0,1,0,1,1,0,0,1,0,7.4,31.0,38.0,188.0,3.9,0.4,1,FN,False negative: low SWE due to obesity window
+49,0,21.7,0,0,1,0,1,0,0,0,0,0,21.9,100.0,157.0,107.0,3.1,2.3,1,TP,Advanced fibrosis phenotype
+26,0,37.7,9,1,1,1,1,1,1,0,0,0,6.0,20.0,22.0,283.0,4.2,1.1,0,TN,Healthy/normal labs
+49,1,32.2,17,0,0,1,1,1,1,0,1,0,17.7,86.0,51.0,214.0,3.9,2.1,0,FP,False positive: extrahepatic cholestasis
+48,1,32.1,25,1,1,0,0,1,1,0,0,0,9.4,26.0,27.0,366.0,3.7,0.7,1,FN,False negative: thrombocytosis masking severity
+40,1,37.1,10,1,1,1,0,1,0,0,1,0,11.1,79.0,52.0,217.0,4.2,1.1,0,FP,False positive: severe steatosis/obesity
+52,0,30.6,17,0,1,0,0,1,0,0,1,0,6.7,32.0,22.0,244.0,4.5,0.5,0,TN,Healthy/normal labs
+57,1,37.6,17,1,0,0,0,1,0,0,1,0,5.6,33.0,25.0,302.0,3.9,0.7,0,TN,Healthy/normal labs
+83,0,19.5,16,1,0,0,0,0,0,0,0,0,7.4,26.0,37.0,308.0,4.0,1.0,0,TN,Healthy/normal labs
+84,0,27.4,22,0,0,0,1,0,0,1,0,0,22.3,63.0,112.0,87.0,3.1,3.5,1,TP,Advanced fibrosis phenotype
+26,0,40.3,3,1,1,1,1,1,0,0,0,0,5.0,33.0,32.0,295.0,4.6,0.8,0,TN,Healthy/normal labs
+33,1,18.3,17,1,1,0,0,0,0,0,0,0,8.1,25.0,28.0,346.0,3.9,0.6,1,FN,False negative: thrombocytosis masking severity
+51,1,18.1,13,1,1,0,0,0,0,0,1,0,11.3,36.0,22.0,197.0,3.7,0.5,0,FP,False positive: post-prandial stiffness rise
+80,1,24.4,24,1,0,1,1,0,0,0,1,0,9.3,40.0,21.0,173.0,3.6,0.8,1,FN,False negative: low albumin but mild enzymes
+81,1,40.8,21,0,0,0,1,1,0,0,0,0,9.1,29.0,28.0,200.0,3.7,0.8,1,FN,False negative: elderly with near-normal labs
+59,0,28.7,1,0,0,1,0,0,0,0,0,0,4.7,17.0,25.0,296.0,3.9,0.5,0,TN,Healthy/normal labs
+29,0,21.5,25,1,1,0,1,0,0,1,1,0,5.8,29.0,21.0,213.0,4.6,0.4,0,TN,Healthy/normal labs
+83,0,27.7,6,0,0,1,1,0,0,0,1,0,8.1,24.0,22.0,193.0,3.4,0.5,1,FN,False negative: elderly with near-normal labs
+44,0,41.8,21,0,1,1,1,1,0,0,1,0,6.7,36.0,33.0,287.0,3.5,1.0,1,FN,False negative: low SWE due to obesity window
+24,0,26.7,6,0,0,1,1,0,0,0,1,0,6.0,25.0,16.0,223.0,4.7,1.0,0,TN,Healthy/normal labs
+58,1,29.4,0,1,1,1,0,0,0,0,1,0,6.3,26.0,22.0,284.0,4.6,0.3,0,TN,Healthy/normal labs
+24,1,36.7,10,1,1,1,0,1,0,0,1,0,8.9,39.0,42.0,198.0,3.4,0.9,1,FN,False negative: low albumin but mild enzymes
+28,1,44.5,18,1,0,1,1,1,0,0,1,1,7.3,30.0,29.0,311.0,4.5,0.5,0,TN,Healthy/normal labs
+44,1,27.6,9,1,0,1,1,0,0,0,1,0,19.6,49.0,68.0,251.0,3.9,0.8,0,FP,False positive: hepatic congestion (right-heart failure)
+72,0,27.8,16,0,0,1,1,0,0,0,0,0,13.3,43.0,36.0,285.0,4.4,1.0,0,FP,False positive: post-prandial stiffness rise
+18,0,36.5,3,0,0,0,0,1,0,0,0,0,22.2,189.0,115.0,132.0,3.1,1.7,1,TP,Advanced fibrosis phenotype
+84,0,41.4,14,1,0,1,1,1,0,0,0,0,5.9,35.0,20.0,207.0,4.1,0.9,0,TN,Healthy/normal labs
+18,1,38.9,15,1,0,0,0,1,0,0,1,0,7.1,31.0,17.0,314.0,4.1,0.5,1,FN,False negative: low SWE due to obesity window
+36,1,33.0,13,1,0,1,1,1,0,0,0,0,15.8,702.0,442.0,257.0,4.2,1.0,0,FP,False positive: acute hepatitis (inflammation)
+79,1,22.0,3,0,0,0,0,0,0,0,0,0,16.7,137.0,62.0,98.0,3.4,2.1,1,TP,Advanced fibrosis phenotype
+60,0,40.4,19,1,1,0,1,1,0,0,0,0,5.3,15.0,21.0,239.0,4.4,1.0,0,TN,Healthy/normal labs
+70,1,39.8,10,0,1,0,1,1,0,0,1,0,7.8,19.0,30.0,237.0,3.5,0.6,1,FN,False negative: elderly with near-normal labs
+25,1,36.1,25,1,1,0,0,1,0,0,0,1,9.1,32.0,43.0,253.0,3.4,0.7,1,FN,False negative: low albumin but mild enzymes
+23,0,43.3,24,1,0,0,1,1,0,0,1,1,7.8,22.0,17.0,194.0,4.0,0.6,1,FN,False negative: low SWE due to obesity window
+47,0,18.8,4,1,0,1,1,0,0,0,0,0,14.0,171.0,178.0,115.0,3.0,3.1,1,TP,Advanced fibrosis phenotype
+66,1,26.4,16,0,1,0,1,0,0,1,1,0,6.3,28.0,16.0,235.0,4.5,0.9,0,TN,Healthy/normal labs
+81,0,24.0,2,0,0,1,0,0,0,0,1,1,8.9,25.0,16.0,235.0,3.7,0.9,1,FN,False negative: elderly with near-normal labs

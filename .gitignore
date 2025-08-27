@@ -1,0 +1,12 @@
+# Python / Backend
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db

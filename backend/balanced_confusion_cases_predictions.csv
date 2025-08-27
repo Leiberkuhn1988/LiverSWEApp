@@ -1,0 +1,201 @@
+pred_prob,pred_label,fibrosis_target,Scenario,intended_outcome
+,,0,False positive: severe steatosis/obesity,FP
+,,0,Healthy/normal labs,TN
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,1,False negative: low SWE due to obesity window,FN
+,,1,False negative: low SWE due to obesity window,FN
+,,0,False positive: extrahepatic cholestasis,FP
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: severe steatosis/obesity,FP
+,,0,False positive: extrahepatic cholestasis,FP
+,,1,False negative: low SWE due to obesity window,FN
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,0,False positive: extrahepatic cholestasis,FP
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,1,False negative: low SWE due to obesity window,FN
+,,0,Healthy/normal labs,TN
+,,1,False negative: low SWE due to obesity window,FN
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: acute hepatitis (inflammation),FP
+,,0,False positive: post-prandial stiffness rise,FP
+,,1,False negative: low albumin but mild enzymes,FN
+,,1,False negative: low SWE due to obesity window,FN
+,,0,False positive: severe steatosis/obesity,FP
+,,0,False positive: extrahepatic cholestasis,FP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: acute hepatitis (inflammation),FP
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,1,False negative: elderly with near-normal labs,FN
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,0,False positive: severe steatosis/obesity,FP
+,,1,False negative: low albumin but mild enzymes,FN
+,,0,Healthy/normal labs,TN
+,,1,Advanced fibrosis phenotype,TP
+,,1,False negative: low albumin but mild enzymes,FN
+,,1,False negative: low albumin but mild enzymes,FN
+,,0,False positive: acute hepatitis (inflammation),FP
+,,0,Healthy/normal labs,TN
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: extrahepatic cholestasis,FP
+,,1,False negative: low SWE due to obesity window,FN
+,,0,Healthy/normal labs,TN
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: extrahepatic cholestasis,FP
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,0,False positive: post-prandial stiffness rise,FP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,0,False positive: post-prandial stiffness rise,FP
+,,1,False negative: thrombocytosis masking severity,FN
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,0,False positive: post-prandial stiffness rise,FP
+,,1,False negative: elderly with near-normal labs,FN
+,,1,False negative: low SWE due to obesity window,FN
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,0,False positive: acute hepatitis (inflammation),FP
+,,0,False positive: extrahepatic cholestasis,FP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,0,Healthy/normal labs,TN
+,,1,False negative: low albumin but mild enzymes,FN
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,0,False positive: extrahepatic cholestasis,FP
+,,0,Healthy/normal labs,TN
+,,0,False positive: acute hepatitis (inflammation),FP
+,,0,Healthy/normal labs,TN
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,1,False negative: elderly with near-normal labs,FN
+,,1,Advanced fibrosis phenotype,TP
+,,1,False negative: thrombocytosis masking severity,FN
+,,1,False negative: low albumin but mild enzymes,FN
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,0,False positive: acute hepatitis (inflammation),FP
+,,0,False positive: post-prandial stiffness rise,FP
+,,1,False negative: thrombocytosis masking severity,FN
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,1,False negative: low albumin but mild enzymes,FN
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,1,Advanced fibrosis phenotype,TP
+,,1,False negative: thrombocytosis masking severity,FN
+,,1,False negative: thrombocytosis masking severity,FN
+,,0,False positive: post-prandial stiffness rise,FP
+,,1,Advanced fibrosis phenotype,TP
+,,1,False negative: low SWE due to obesity window,FN
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,0,False positive: severe steatosis/obesity,FP
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,1,False negative: low SWE due to obesity window,FN
+,,1,False negative: low albumin but mild enzymes,FN
+,,0,Healthy/normal labs,TN
+,,0,False positive: post-prandial stiffness rise,FP
+,,1,False negative: thrombocytosis masking severity,FN
+,,1,False negative: thrombocytosis masking severity,FN
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,1,False negative: low SWE due to obesity window,FN
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,1,False negative: low albumin but mild enzymes,FN
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,1,False negative: elderly with near-normal labs,FN
+,,1,False negative: low albumin but mild enzymes,FN
+,,1,False negative: elderly with near-normal labs,FN
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: acute hepatitis (inflammation),FP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,0,False positive: extrahepatic cholestasis,FP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: extrahepatic cholestasis,FP
+,,1,False negative: elderly with near-normal labs,FN
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,1,Advanced fibrosis phenotype,TP
+,,1,False negative: low albumin but mild enzymes,FN
+,,0,False positive: extrahepatic cholestasis,FP
+,,0,False positive: severe steatosis/obesity,FP
+,,1,False negative: elderly with near-normal labs,FN
+,,1,Advanced fibrosis phenotype,TP
+,,1,Advanced fibrosis phenotype,TP
+,,0,False positive: acute hepatitis (inflammation),FP
+,,0,Healthy/normal labs,TN
+,,1,Advanced fibrosis phenotype,TP
+,,1,False negative: thrombocytosis masking severity,FN
+,,1,Advanced fibrosis phenotype,TP
+,,1,False negative: low SWE due to obesity window,FN
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,0,False positive: extrahepatic cholestasis,FP
+,,1,False negative: thrombocytosis masking severity,FN
+,,0,False positive: severe steatosis/obesity,FP
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,1,False negative: thrombocytosis masking severity,FN
+,,0,False positive: post-prandial stiffness rise,FP
+,,1,False negative: low albumin but mild enzymes,FN
+,,1,False negative: elderly with near-normal labs,FN
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,1,False negative: elderly with near-normal labs,FN
+,,1,False negative: low SWE due to obesity window,FN
+,,0,Healthy/normal labs,TN
+,,0,Healthy/normal labs,TN
+,,1,False negative: low albumin but mild enzymes,FN
+,,0,Healthy/normal labs,TN
+,,0,False positive: hepatic congestion (right-heart failure),FP
+,,0,False positive: post-prandial stiffness rise,FP
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,1,False negative: low SWE due to obesity window,FN
+,,0,False positive: acute hepatitis (inflammation),FP
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,1,False negative: elderly with near-normal labs,FN
+,,1,False negative: low albumin but mild enzymes,FN
+,,1,False negative: low SWE due to obesity window,FN
+,,1,Advanced fibrosis phenotype,TP
+,,0,Healthy/normal labs,TN
+,,1,False negative: elderly with near-normal labs,FN
